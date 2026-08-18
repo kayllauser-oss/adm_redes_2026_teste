@@ -1,5 +1,286 @@
-<html>
-  <body>
-    Olá, Mundo
-  </body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Projeto</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        /* CABEÇALHO */
+        header {
+            background: #171717;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00bcd4;
+        }
+
+        /* ÁREA PRINCIPAL */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+
+            background: linear-gradient(
+                135deg,
+                #171717,
+                #303030
+            );
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 span {
+            color: #00bcd4;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #ddd;
+            margin-bottom: 30px;
+        }
+
+        /* BOTÃO */
+        .button {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #00bcd4;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #0097a7;
+            transform: translateY(-2px);
+        }
+
+        /* SEÇÃO SOBRE */
+        .about {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        /* CARDS */
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #00a0b5;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #666;
+        }
+
+        /* RODAPÉ */
+        footer {
+            background: #171717;
+            color: #aaa;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h2 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <h1>Meu Projeto</h1>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#recursos">Recursos</a>
+        </nav>
+
+    </header>
+
+
+    <!-- FRONT PAGE -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <h2>
+                Bem-vindo ao <span>Meu Projeto</span>
+            </h2>
+
+            <p>
+                Uma solução simples, moderna e intuitiva
+                desenvolvida para facilitar o seu dia a dia.
+            </p>
+
+            <a href="#sobre" class="button">
+                Conheça o projeto
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOBRE -->
+    <section class="about" id="sobre">
+
+        <h2>Sobre o projeto</h2>
+
+        <p>
+            Este projeto foi desenvolvido utilizando tecnologias
+            modernas da web, buscando oferecer uma experiência
+            simples, rápida e agradável para os usuários.
+        </p>
+
+
+        <!-- CARDS -->
+        <div class="cards" id="recursos">
+
+            <div class="card">
+
+                <h3>🚀 Rápido</h3>
+
+                <p>
+                    Interface leve e otimizada para proporcionar
+                    uma experiência rápida e eficiente.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>💡 Simples</h3>
+
+                <p>
+                    Design intuitivo pensado para facilitar
+                    a utilização do sistema.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>📱 Responsivo</h3>
+
+                <p>
+                    Funciona em computadores, tablets e
+                    celulares.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            © 2026 Meu Projeto — Desenvolvido com HTML e CSS
+        </p>
+
+    </footer>
+
+</body>
 </html>
